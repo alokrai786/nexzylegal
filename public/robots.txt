@@ -1,3 +1,4 @@
 User-agent: *
 Allow: /
-Sitemap: https://pages.dev
+Disallow: /toolkit-download/
+Sitemap: https://nexzylegal.com
