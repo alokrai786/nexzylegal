@@ -14,6 +14,8 @@ const TOOLS = [
   { title: "Notice to Vacate Premises", desc: "Section 106 TP Act landlord notice to terminate tenancy and recover possession.", href: "/eviction-vacate-notice/", badge: "TP Act, 1882", icon: Home },
   { title: "BNS / BNSS / BSA vs. IPC Mapper", desc: "Check 1 July 2024 cutoff applicability and compare old vs. new criminal sections.", href: "/law-transition/", badge: "BNS 2023", icon: ShieldCheck },
   { title: "Indian Legal Authority Finder", desc: "Locate State SLSA/DLSA legal aid, Cyber Cell, Consumer Commission & e-Stamp portals.", href: "/authority-finder/", badge: "Directory", icon: MapPin },
+  { title: "AI Legal Awareness Assistant", desc: "Multilingual BNS/IPC date-aware legal guidance in English, Hindi, Telugu & Bengali.", href: "/ai-assistant/", badge: "AI Guide", icon: ShieldCheck },
+  { title: "Legal Document & Notice Analyser", desc: "Scan notices and contracts for missing limitation dates, jurisdiction & arbitration traps.", href: "/document-analyser/", badge: "Risk Scan", icon: FileText },
 ];
 export default function HomePage() {
   const { lang } = useLang();

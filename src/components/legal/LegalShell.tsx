@@ -27,7 +27,7 @@ export function AppShell({ children }: { children: React.ReactNode }) {
             <Link href="/rent-agreement/">Rent</Link>
             <Link href="/law-transition/">BNS/IPC</Link>
             <Link href="/authority-finder/">Authorities</Link>
-          </nav>
+          <Link href="/ai-assistant/">AI Assistant</Link><Link href="/document-analyser/">Analyser</Link></nav>
           <div className="flex items-center gap-1 rounded-lg border border-slate-200 bg-slate-50 p-1">
             {LANGS.map((l) => (
               <button key={l.code} onClick={() => setLang(l.code)} className={`rounded px-2 py-0.5 text-xs font-medium ${lang === l.code ? "bg-slate-900 text-white" : "text-slate-600 hover:text-slate-900"}`}>{l.label}</button>
