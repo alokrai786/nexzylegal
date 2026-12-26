@@ -8,6 +8,7 @@ const TOOLS = [
   { title: "UP & India Stamp Duty Calculator", desc: "Calculate stamp duty (including UP women rebate) and registration fees.", href: "/stamp-duty-calculator/", badge: "Stamp Acts", icon: Calculator },
   { title: "11-Month Rent Agreement Builder", desc: "Residential rent agreement ready for printing on e-Stamp paper.", href: "/rent-agreement/", badge: "Property Law", icon: Home },
   { title: "Money Recovery Legal Notice", desc: "15-day formal demand notice for unpaid invoices, hand loans, or security deposits.", href: "/money-recovery-notice/", badge: "Order 37 CPC", icon: Scale },
+  { title: "General Affidavit Formatter", desc: "Self-declaration affidavit for address proof, name change, or lost documents on e-Stamp paper.", href: "/affidavit-generator/", badge: "Oaths Act", icon: FileText },
 ];
 export default function HomePage() {
   return (

@@ -10,7 +10,7 @@ export function Navbar() {
         <Link href="/" className="flex items-center gap-2 font-bold text-slate-900"><Scale className="h-5 w-5 text-blue-900" /><span>nexzylegal</span></Link>
         <nav className="hidden gap-5 text-xs font-medium text-slate-600 md:flex">
           <Link href="/rti-generator/">RTI</Link><Link href="/consumer-complaint/">Consumer</Link><Link href="/cheque-bounce-notice/">Sec 138</Link><Link href="/stamp-duty-calculator/">Stamp Duty</Link><Link href="/rent-agreement/">Rent Agreement</Link>
-        <Link href="/money-recovery-notice/">Recovery</Link></nav>
+        <Link href="/money-recovery-notice/">Recovery</Link><Link href="/affidavit-generator/">Affidavit</Link></nav>
       </div>
     </header>
   );

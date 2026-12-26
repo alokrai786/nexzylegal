@@ -28,5 +28,10 @@ export const GUIDES: Record<string, { title: string; points: string[]; faqs: { q
     title: "Civil Money Recovery Notice & Limitation Guide",
     points: ["Under the Limitation Act, 1963, a civil suit for money recovery must be filed within 3 years from the date of default or last written acknowledgment.", "Attach bank transfer UTR numbers, WhatsApp confirmations, or signed invoices as documentary proof.", "A formal legal notice often prompts pre-suit settlement and establishes bona fide demand for interest."],
     faqs: [{ q: "What is a Summary Suit under Order 37 CPC?", a: "It is an expedited civil procedure for recovering undisputed debts based on written contracts, bills of exchange, or promissory notes." }]
+  },
+  affidavit: {
+    title: "Indian Affidavit Execution & Attestation Rules",
+    points: ["Purchase a Non-Judicial e-Stamp paper (typically Rs. 10, Rs. 50, or Rs. 100 depending on state rules) via SHCIL.", "Sign at both the Deponent and Verification clauses only in front of an Oath Commissioner, Notary Public, or Executive Magistrate.", "Filing a false affidavit on oath attracts criminal liability under Section 227/229 of the Bharatiya Nyaya Sanhita (BNS), 2023."],
+    faqs: [{ q: "Is Notary attestation mandatory for an affidavit?", a: "Yes, an affidavit becomes legally valid only after the deponent signs on oath before a Notary Public, Oath Commissioner, or Magistrate." }]
   }
 };
