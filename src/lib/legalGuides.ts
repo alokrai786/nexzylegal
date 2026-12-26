@@ -33,5 +33,6 @@ export const GUIDES: Record<string, { title: string; points: string[]; faqs: { q
     title: "Indian Affidavit Execution & Attestation Rules",
     points: ["Purchase a Non-Judicial e-Stamp paper (typically Rs. 10, Rs. 50, or Rs. 100 depending on state rules) via SHCIL.", "Sign at both the Deponent and Verification clauses only in front of an Oath Commissioner, Notary Public, or Executive Magistrate.", "Filing a false affidavit on oath attracts criminal liability under Section 227/229 of the Bharatiya Nyaya Sanhita (BNS), 2023."],
     faqs: [{ q: "Is Notary attestation mandatory for an affidavit?", a: "Yes, an affidavit becomes legally valid only after the deponent signs on oath before a Notary Public, Oath Commissioner, or Magistrate." }]
-  }
+  },
+  vacate: { title: "Section 106 Transfer of Property Act Eviction Rules", points: ["Serve at least 15 days clear written notice (or the agreed notice period) via Registered Post AD / Speed Post.", "Check state Rent Control laws such as the UP Regulation of Urban Premises Tenancy Act, 2021."], faqs: [{ q: "Can a landlord disconnect electricity without notice?", a: "No, cutting essential utilities without due process is illegal; always serve a formal Section 106 notice first." }] }
 };

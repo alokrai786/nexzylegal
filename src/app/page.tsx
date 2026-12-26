@@ -9,6 +9,7 @@ const TOOLS = [
   { title: "11-Month Rent Agreement Builder", desc: "Residential rent agreement ready for printing on e-Stamp paper.", href: "/rent-agreement/", badge: "Property Law", icon: Home },
   { title: "Money Recovery Legal Notice", desc: "15-day formal demand notice for unpaid invoices, hand loans, or security deposits.", href: "/money-recovery-notice/", badge: "Order 37 CPC", icon: Scale },
   { title: "General Affidavit Formatter", desc: "Self-declaration affidavit for address proof, name change, or lost documents on e-Stamp paper.", href: "/affidavit-generator/", badge: "Oaths Act", icon: FileText },
+  { title: "Notice to Vacate Premises", desc: "Section 106 TP Act landlord notice to terminate tenancy and recover vacant possession.", href: "/eviction-vacate-notice/", badge: "TP Act, 1882", icon: Home },
 ];
 export default function HomePage() {
   return (
