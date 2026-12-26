@@ -1,0 +1,3 @@
+import type { Metadata } from "next";
+export const metadata: Metadata = { title: "Consumer Complaint & Legal Notice Drafter (CPA 2019) | nexzylegal", description: "Draft pre-litigation consumer legal notices under Section 35 of Consumer Protection Act 2019 for e-Daakhil filing.", openGraph: { title: "Consumer Complaint & Legal Notice Drafter (CPA 2019) | nexzylegal", description: "Draft pre-litigation consumer legal notices under Section 35 of Consumer Protection Act 2019 for e-Daakhil filing.", type: "website" } };
+export default function Layout({ children }: { children: React.ReactNode }) { return children; }

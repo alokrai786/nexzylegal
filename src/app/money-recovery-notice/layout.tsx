@@ -1,0 +1,3 @@
+import type { Metadata } from "next";
+export const metadata: Metadata = { title: "Legal Notice for Money Recovery Format (Order 37 CPC) | nexzylegal", description: "Draft a 15-day formal demand notice for recovery of unpaid invoices, friendly loans, or security deposits in India.", openGraph: { title: "Legal Notice for Money Recovery Format (Order 37 CPC) | nexzylegal", description: "Draft a 15-day formal demand notice for recovery of unpaid invoices, friendly loans, or security deposits in India.", type: "website" } };
+export default function Layout({ children }: { children: React.ReactNode }) { return children; }

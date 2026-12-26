@@ -1,0 +1,3 @@
+import type { Metadata } from "next";
+export const metadata: Metadata = { title: "11-Month Rent Agreement Format & Generator Online | nexzylegal", description: "Create residential 11-month rent agreements ready for printing on Rs. 100 or Rs. 500 e-Stamp paper across India.", openGraph: { title: "11-Month Rent Agreement Format & Generator Online | nexzylegal", description: "Create residential 11-month rent agreements ready for printing on Rs. 100 or Rs. 500 e-Stamp paper across India.", type: "website" } };
+export default function Layout({ children }: { children: React.ReactNode }) { return children; }

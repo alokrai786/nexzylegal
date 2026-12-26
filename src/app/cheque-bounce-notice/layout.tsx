@@ -1,0 +1,3 @@
+import type { Metadata } from "next";
+export const metadata: Metadata = { title: "Section 138 Cheque Bounce Notice Generator (NI Act 1881) | nexzylegal", description: "Generate statutory 15-day cheque dishonour demand notices within 30 days of Bank Return Memo under Section 138 NI Act.", openGraph: { title: "Section 138 Cheque Bounce Notice Generator (NI Act 1881) | nexzylegal", description: "Generate statutory 15-day cheque dishonour demand notices within 30 days of Bank Return Memo under Section 138 NI Act.", type: "website" } };
+export default function Layout({ children }: { children: React.ReactNode }) { return children; }

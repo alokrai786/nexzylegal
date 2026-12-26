@@ -1,0 +1,3 @@
+import type { Metadata } from "next";
+export const metadata: Metadata = { title: "RTI Application Generator Online (Section 6(1) Format) | nexzylegal", description: "Free browser-only RTI Act 2005 application generator with Rs. 10 IPO & BPL fee exemption format for Central and State PIOs.", openGraph: { title: "RTI Application Generator Online (Section 6(1) Format) | nexzylegal", description: "Free browser-only RTI Act 2005 application generator with Rs. 10 IPO & BPL fee exemption format for Central and State PIOs.", type: "website" } };
+export default function Layout({ children }: { children: React.ReactNode }) { return children; }

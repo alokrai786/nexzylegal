@@ -1,0 +1,3 @@
+import type { Metadata } from "next";
+export const metadata: Metadata = { title: "UP & India Stamp Duty Calculator (Women Rebate) | nexzylegal", description: "Calculate property stamp duty and registration charges in Uttar Pradesh (with 1% women rebate), Delhi, Maharashtra, and Karnataka.", openGraph: { title: "UP & India Stamp Duty Calculator (Women Rebate) | nexzylegal", description: "Calculate property stamp duty and registration charges in Uttar Pradesh (with 1% women rebate), Delhi, Maharashtra, and Karnataka.", type: "website" } };
+export default function Layout({ children }: { children: React.ReactNode }) { return children; }
