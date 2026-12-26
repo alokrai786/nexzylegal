@@ -4,7 +4,7 @@ import { GUIDES } from "@/lib/legalGuides";
 import { useState } from "react";
 import { DocumentPreview } from "@/components/legal/DocumentPreview";
 export default function ConsumerPage() {
-  const [f, setF] = useState({ name: "", addr: "", co: "", coAddr: "", inv: "", date: "", amt: "", comp: "10000", desc: "Defective product / deficiency in service." });
+  const [f, setF] = useState({ name: "", addr: "", co: "", coAddr: "", inv: "", date: "", amt: "", comp: "", desc: "Defective product / deficiency in service." });
   const draft = `LEGAL NOTICE UNDER SECTION 35 OF CONSUMER PROTECTION ACT, 2019
 
 Date: ${new Date().toLocaleDateString("en-IN")}
@@ -15,7 +15,7 @@ Subject: Deficiency in Service / Unfair Trade Practice (Invoice ${f.inv || "[Inv
 
 1. I purchased goods/services for Rs. ${f.amt || "[Amount]"}/- and am a Consumer under Section 2(7) of CPA, 2019.
 2. Deficiency details: ${f.desc}
-3. You are called upon to refund/replace Rs. ${f.amt || "[Amount]"}/- plus Rs. ${f.comp}/- compensation within 15 days, failing which a ormal complaint will be filed on e-Daakhil.
+3. You are called upon to refund/replace Rs. ${f.amt || "[Amount]"}/- plus Rs. ${f.comp || "[Compensation Amount]"}/- compensation within 15 days, failing which a ormal complaint will be filed on e-Daakhil.
 
 Yours sincerely,
 ${f.name || "[Signature & Name]"}`;
