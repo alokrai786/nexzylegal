@@ -21,7 +21,7 @@ export function LegalDisclaimer() {
       <div className="mx-auto max-w-6xl px-4">
         <div className="flex items-start gap-3 rounded-lg border border-amber-200 bg-amber-50 p-4 text-amber-950">
           <ShieldAlert className="mt-0.5 h-5 w-5 shrink-0 text-amber-700" />
-          <p><strong>Legal Awareness Disclaimer (BCI Rule 36 Compliant):</strong> nexzylegal is a self-help document formatter, not a law firm. It does not solicit legal work, give legal advice, or create an advocate-client relationship. Verify state stamp rates and deadlines with a qualified advocate before filing.</p>
+          <p><strong>Legal Awareness Disclaimer (BCI Rule 36 Compliant):</strong> nexzylegal is a self-help document formatter, not a law firm. It does not solicit legal work, give legal advice, or create an advocate-client relationship. Verify state stamp rates and deadlines with a qualified advocate before filing. <Link href="/disclaimer/" className="underline font-medium">Full Disclaimer</Link> • <Link href="/privacy/" className="underline font-medium">Privacy Policy</Link></p>
         </div>
       </div>
     </footer>
