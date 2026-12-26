@@ -1,4 +1,6 @@
 "use client";
+import { LegalGuide } from "@/components/legal/LegalGuide";
+import { GUIDES } from "@/lib/legalGuides";
 import { useState } from "react";
 import { DocumentPreview } from "@/components/legal/DocumentPreview";
 export default function RTIPage() {
@@ -42,6 +44,7 @@ Mobile: ${f.phone || "[Phone]"}`;
         </div>
         <DocumentPreview title="RTI Application" content={draft} />
       </div>
+          <LegalGuide {...GUIDES.rti} />
     </main>
   );
 }

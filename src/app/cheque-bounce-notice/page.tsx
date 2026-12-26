@@ -1,4 +1,6 @@
 "use client";
+import { LegalGuide } from "@/components/legal/LegalGuide";
+import { GUIDES } from "@/lib/legalGuides";
 import { useState } from "react";
 import { DocumentPreview } from "@/components/legal/DocumentPreview";
 export default function ChequePayage() {
@@ -33,6 +35,7 @@ ${f.payee || "[Payee Signature & Name]"}`;
         </div>
         <DocumentPreview title="Section 138 Notice" content={draft} />
       </div>
+          <LegalGuide {...GUIDES.sec138} />
     </main>
   );
 }

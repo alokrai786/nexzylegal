@@ -1,4 +1,6 @@
 "use client";
+import { LegalGuide } from "@/components/legal/LegalGuide";
+import { GUIDES } from "@/lib/legalGuides";
 import { useState } from "react";
 const RATES: Record<string, { m: number; f: number; j: number; reg: number; cap?: number; note: string }> = {
   "Uttar Pradesh (UP)": { m: 7, f: 6, j: 6.5, reg: 1, note: "UP grants 1% stamp duty rebate for women buyers (up to Rs. 10 lakh value rebate cap)." },
@@ -31,6 +33,7 @@ export default function StampPage() {
           <p className="mt-4 text-xs text-slate-300">{c.note}</p>
         </div>
       </div>
+          <LegalGuide {...GUIDES.stamp} />
     </main>
   );
 }

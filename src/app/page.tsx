@@ -7,6 +7,7 @@ const TOOLS = [
   { title: "Section 138 Cheque Bounce Notice", desc: "15-day statutory demand notice within 30 days of Bank Return Memo receipt.", href: "/cheque-bounce-notice/", badge: "NI Act, 1881", icon: AlertCircle },
   { title: "UP & India Stamp Duty Calculator", desc: "Calculate stamp duty (including UP women rebate) and registration fees.", href: "/stamp-duty-calculator/", badge: "Stamp Acts", icon: Calculator },
   { title: "11-Month Rent Agreement Builder", desc: "Residential rent agreement ready for printing on e-Stamp paper.", href: "/rent-agreement/", badge: "Property Law", icon: Home },
+  { title: "Money Recovery Legal Notice", desc: "15-day formal demand notice for unpaid invoices, hand loans, or security deposits.", href: "/money-recovery-notice/", badge: "Order 37 CPC", icon: Scale },
 ];
 export default function HomePage() {
   return (

@@ -1,4 +1,6 @@
 "use client";
+import { LegalGuide } from "@/components/legal/LegalGuide";
+import { GUIDES } from "@/lib/legalGuides";
 import { useState } from "react";
 import { DocumentPreview } from "@/components/legal/DocumentPreview";
 export default function RentPage() {
@@ -35,6 +37,7 @@ WITNESS 1: _____________ | WITNESS 2: _____________`;
         </div>
         <DocumentPreview title="11 Month Rent Agreement" content={draft} />
       </div>
+          <LegalGuide {...GUIDES.rent} />
     </main>
   );
 }
