@@ -11,14 +11,14 @@ export default function AffidavitPage() {
       <h1 className="text-2xl font-bold">General Affidavit Formatter (e-Stamp Ready)</h1>
       <div className="mt-6 grid gap-8 lg:grid-cols-2">
         <div className="space-y-4 rounded-xl border bg-white p-6">
-          <input className="w-full rounded-lg border p-2.5 text-sm" placeholder="Deponent Full Name" value={f.name} onChange={(e) => setF({ ...f, name: e.target.value })} />
-          <div className="grid grid-cols-3 gap-3"><input className="col-span-2 rounded-lg border p-2.5 text-sm" placeholder="Father / Spouse Name" value={f.parent} onChange={(e) => setF({ ...f, parent: e.target.value })} /><input type="number" className="rounded-lg border p-2.5 text-sm" placeholder="Age" value={f.age} onChange={(e) => setF({ ...f, age: e.target.value })} /></div>
-          <input className="w-full rounded-lg border p-2.5 text-sm" placeholder="Residential Address" value={f.addr} onChange={(e) => setF({ ...f, addr: e.target.value })} />
-          <input className="w-full rounded-lg border p-2.5 text-sm" placeholder="Place of Verification (City, State)" value={f.place} onChange={(e) => setF({ ...f, place: e.target.value })} />
-          <input className="w-full rounded-lg border p-2.5 text-sm" placeholder="Purpose (e.g. Gap Year / Lost Document)" value={f.purpose} onChange={(e) => setF({ ...f, purpose: e.target.value })} />
-          <textarea rows={4} className="w-full rounded-lg border p-2.5 text-sm" value={f.stmt} onChange={(e) => setF({ ...f, stmt: e.target.value })} />
+          <div><label className="mb-1 block text-xs font-medium text-slate-600">Deponent Full Name</label><input className="w-full rounded-lg border p-2.5 text-sm" placeholder="Your Full Name" value={f.name} onChange={(e) => setF({ ...f, name: e.target.value })} /></div>
+          <div className="grid grid-cols-3 gap-3"><div className="col-span-2"><div><label className="mb-1 block text-xs font-medium text-slate-600">Father / Spouse Name</label><input className="w-full rounded-lg border p-2.5 text-sm" placeholder="Parent or Spouse Name" value={f.parent} onChange={(e) => setF({ ...f, parent: e.target.value })} /></div></div><div><label className="mb-1 block text-xs font-medium text-slate-600">Age (Years)</label><input type="number" className="w-full rounded-lg border p-2.5 text-sm" value={f.age} onChange={(e) => setF({ ...f, age: e.target.value })} /></div></div>
+          <div><label className="mb-1 block text-xs font-medium text-slate-600">Residential Postal Address</label><input className="w-full rounded-lg border p-2.5 text-sm" placeholder="Your Full Address" value={f.addr} onChange={(e) => setF({ ...f, addr: e.target.value })} /></div>
+          <div><label className="mb-1 block text-xs font-medium text-slate-600">Place of Verification (City, State)</label><input className="w-full rounded-lg border p-2.5 text-sm" value={f.place} onChange={(e) => setF({ ...f, place: e.target.value })} /></div>
+          <div><label className="mb-1 block text-xs font-medium text-slate-600">Affidavit Purpose / Subject</label><input className="w-full rounded-lg border p-2.5 text-sm" placeholder="e.g. Gap Year / Lost Document" value={f.purpose} onChange={(e) => setF({ ...f, purpose: e.target.value })} /></div>
+          <div><label className="mb-1 block text-xs font-medium text-slate-600">Declaration Statements</label><textarea rows={4} className="w-full rounded-lg border p-2.5 text-sm" value={f.stmt} onChange={(e) => setF({ ...f, stmt: e.target.value })} /></div>
         </div>
-        <DocumentPreview title="General Affidavit" content={draft} />
+        <DocumentPreview title="General Affidavit" content={draft} partnerCategory="estamp" />
       </div>
       <LegalGuide {...GUIDES.affidavit} />
     </main>
