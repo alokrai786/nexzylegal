@@ -18,7 +18,7 @@ function getGrounding(prompt: string): string {
 
 async function getEmbed1536(text: string): Promise<number[] | null> {
   if (process.env.GEMINI_API_KEY) {
-    const r = await fetch(`https://googleapis.com{process.env.GEMINI_API_KEY}`, {
+    const r = await fetch(`https://generativelanguage.googleapis.com/v1beta/models/gemini-2.5-flash:generateContent?key=${process.env.GEMINI_API_KEY}`, {
       method: "POST", headers: { "Content-Type": "application/json" },
       body: JSON.stringify({ model: "models/gemini-embedding-001", content: { parts: [{ text }] }, outputDimensionality: 1536 }),
     });
@@ -50,7 +50,7 @@ export async function POST(req: NextRequest) {
     }
 
     const sys = `You are an Indian Legal Awareness Assistant for nexzylegal.com. Reply in ${lang}. Regime: ${regime}. Cite Indian statutes & portals (1930, NALSA 15100, e-Daakhil). BCI Rule 36: Do NOT solicit legal work; advise consulting an Advocate.\n${getGrounding(prompt)}`;
-    const aiRes = await fetch(`https://googleapis.com{process.env.GEMINI_API_KEY}`, {
+    const aiRes = await fetch(`https://generativelanguage.googleapis.com/v1beta/models/gemini-2.5-flash:generateContent?key=${process.env.GEMINI_API_KEY}`, {
       method: "POST", headers: { "Content-Type": "application/json" },
       body: JSON.stringify({ systemInstruction: { parts: [{ text: sys }] }, contents: [{ role: "user", parts: [{ text: prompt }] }] }),
     });
